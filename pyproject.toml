@@ -1,0 +1,18 @@
+[project]
+name = "test_project"                 # 你的包/项目名
+version = "2025.0.0"                  # 随便定一个课程用版本
+description = "Demo project for COMP0035"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+# 让 setuptools 在 src 目录里找包
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# 可选：给你生成一个命令行命令 `test-hello`
+[project.scripts]
+test-hello = "test_project.main:cli"
